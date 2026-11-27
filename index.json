@@ -1,6 +1,6 @@
 {
-  "expires": "2026-12-27T16:55:04Z",
-  "generated": "2026-11-27T16:55:04Z",
+  "expires": "2026-12-27T17:25:03Z",
+  "generated": "2026-11-27T17:25:03Z",
   "mirrors": [
     "https://splify2.github.io/splify2-core-plugins/",
     "https://cdn.jsdelivr.net/gh/splify2/splify2-core-plugins@gh-pages/"
@@ -315,6 +315,22 @@
       "name": "Каталог списков",
       "type": "plugin",
       "versions": [
+        {
+          "assets": {
+            "all": {
+              "installed": 220718,
+              "path": "lists-catalog/1.0.1/lists-catalog-1.0.1-all.s2p",
+              "sha256": "bb431372a8d51114b5ecd0599927a198f1fd428d629355c250da2752b25923b0",
+              "size": 64641
+            }
+          },
+          "compat": {
+            "splify2-api": "^1.0"
+          },
+          "provides": {},
+          "released": "2026-11-27T17:25:03Z",
+          "version": "1.0.1"
+        },
         {
           "assets": {
             "all": {
