@@ -1,6 +1,6 @@
 {
-  "expires": "2026-12-29T08:54:08Z",
-  "generated": "2026-11-29T08:54:08Z",
+  "expires": "2026-12-29T09:04:47Z",
+  "generated": "2026-11-29T09:04:47Z",
   "mirrors": [
     "https://splify2.github.io/splify2-core-plugins/",
     "https://cdn.jsdelivr.net/gh/splify2/splify2-core-plugins@gh-pages/"
@@ -204,6 +204,26 @@
         {
           "assets": {
             "all": {
+              "installed": 155481,
+              "path": "lang-en/1.0.3/lang-en-1.0.3-all.s2p",
+              "sha256": "0fdf57cc3a13fba84f2abf05039201a4a51a07567fad0454e7bd01c9a3d50f71",
+              "size": 43670
+            }
+          },
+          "compat": {
+            "host-api": "^1.0"
+          },
+          "provides": {
+            "languages": [
+              "en"
+            ]
+          },
+          "released": "2026-11-29T09:04:47Z",
+          "version": "1.0.3"
+        },
+        {
+          "assets": {
+            "all": {
               "installed": 154727,
               "path": "lang-en/1.0.2/lang-en-1.0.2-all.s2p",
               "sha256": "b6a169f24018c3974a518ea26c92f8f88fad4dffd227b22eea120798a48cfa1a",
@@ -271,6 +291,26 @@
       "name": "Русский",
       "type": "language",
       "versions": [
+        {
+          "assets": {
+            "all": {
+              "installed": 202808,
+              "path": "lang-ru/1.0.3/lang-ru-1.0.3-all.s2p",
+              "sha256": "7e027caa3a25a13f28b9b7e925c949e587059dabf4cf96ccb0fa1aae14d3044a",
+              "size": 52499
+            }
+          },
+          "compat": {
+            "host-api": "^1.0"
+          },
+          "provides": {
+            "languages": [
+              "ru"
+            ]
+          },
+          "released": "2026-11-29T09:04:47Z",
+          "version": "1.0.3"
+        },
         {
           "assets": {
             "all": {
